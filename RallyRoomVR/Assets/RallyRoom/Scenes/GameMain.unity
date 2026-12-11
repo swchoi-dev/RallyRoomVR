@@ -133,7 +133,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 99161067b1f54bf45a879c1dfab14be8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.893
+      value: 0.76
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 99161067b1f54bf45a879c1dfab14be8, type: 3}
       propertyPath: m_LocalPosition.z
@@ -171,6 +171,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: TableTennisNet
       objectReference: {fileID: 0}
+    - target: {fileID: 2330614716035280159, guid: 99161067b1f54bf45a879c1dfab14be8, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 5ef5ae966b7b72b4e8adfc82d2fd4261, type: 2}
+    - target: {fileID: 4849473227231366011, guid: 99161067b1f54bf45a879c1dfab14be8, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 20210b7cd4ac63844bdac5139083fd04, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15602,15 +15610,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_LocalScale.x
-      value: 130
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_LocalScale.y
-      value: 130
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_LocalScale.z
-      value: 130
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -15618,7 +15626,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.49
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_LocalPosition.z
@@ -15626,27 +15634,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.5
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.5
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.5
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.5
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: -90
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -90
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -15656,6 +15664,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 8ee33b60050761840966c398d558bd02, type: 2}
+    - target: {fileID: -5754084199372789682, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 85fbdf0dd27b04745916ea51f970f47c, type: 2}
     - target: {fileID: 919132149155446097, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_Name
       value: TableTennisTable

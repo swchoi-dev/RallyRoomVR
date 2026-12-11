@@ -109,6 +109,7 @@ Material:
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
     - _DstBlendAlpha: 0
+    - _EdgeLockPower: 1.5
     - _EnvironmentReflections: 1
     - _GlossMapScale: 0
     - _Glossiness: 0
@@ -126,7 +127,12 @@ Material:
     - _SrcBlendAlpha: 1
     - _Surface: 0
     - _ThreadWidth: 0.15
-    - _UseGridPattern: 1
+    - _TopLockEnd: 1
+    - _TopLockStart: 0.8
+    - _UseGridPattern: 0
+    - _WaveAmplitude: 0.01
+    - _WaveFrequency: 8
+    - _WaveSpeed: 2
     - _WorkflowMode: 1
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1

@@ -285,48 +285,6 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "374df68081b14c7ea2c250dcd6a9896a"
-                },
-                "m_SlotId": 0
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "d32efae4ac6a44b384689f821581d7f6"
-                },
-                "m_SlotId": 1000078408
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "f01ee39ed6df4d2cb3ff52fe7d21f080"
-                },
-                "m_SlotId": 0
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "d32efae4ac6a44b384689f821581d7f6"
-                },
-                "m_SlotId": -58060032
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "db25dd96838a410b8f124e9e32eb5bfc"
-                },
-                "m_SlotId": 0
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "d32efae4ac6a44b384689f821581d7f6"
-                },
-                "m_SlotId": -1219592284
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
                     "m_Id": "10827863767a42c89805eb6254955b2d"
                 },
                 "m_SlotId": 0
@@ -336,132 +294,6 @@
                     "m_Id": "c2c3fcbaf6e641cb95d7c657ae88d6d5"
                 },
                 "m_SlotId": -121964602
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "1cb685e437f44a5b88867d51a7bf689d"
-                },
-                "m_SlotId": 0
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "c2c3fcbaf6e641cb95d7c657ae88d6d5"
-                },
-                "m_SlotId": 2142752
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "d32efae4ac6a44b384689f821581d7f6"
-                },
-                "m_SlotId": 1
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "dbcb53d0bc8b4beaafd18761e2328f62"
-                },
-                "m_SlotId": 0
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "c2c3fcbaf6e641cb95d7c657ae88d6d5"
-                },
-                "m_SlotId": 1
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "dbcb53d0bc8b4beaafd18761e2328f62"
-                },
-                "m_SlotId": 1
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "f2e674ab88c4460ab1f8002b3474c4f6"
-                },
-                "m_SlotId": 0
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "cdc7696a95bf4e84bc8d90c4a359d894"
-                },
-                "m_SlotId": 1480439901
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "85836a7f71b945c381f755eabc4a0d33"
-                },
-                "m_SlotId": 0
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "cdc7696a95bf4e84bc8d90c4a359d894"
-                },
-                "m_SlotId": -2071939528
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "eb46609fa5f44a16ba2df1a537d27103"
-                },
-                "m_SlotId": 0
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "cdc7696a95bf4e84bc8d90c4a359d894"
-                },
-                "m_SlotId": 362460177
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "a06d02f8f04e4084bc99d89e365922de"
-                },
-                "m_SlotId": 0
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "cdc7696a95bf4e84bc8d90c4a359d894"
-                },
-                "m_SlotId": -1625290888
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "cdc7696a95bf4e84bc8d90c4a359d894"
-                },
-                "m_SlotId": 1
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "868c037ac7334343aead1ad344eb7884"
-                },
-                "m_SlotId": 0
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "868c037ac7334343aead1ad344eb7884"
-                },
-                "m_SlotId": 2
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "3aeebc200c124d7b8c208405c80f101e"
-                },
-                "m_SlotId": 3
             }
         },
         {
@@ -481,29 +313,29 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "3aeebc200c124d7b8c208405c80f101e"
+                    "m_Id": "1831ce866c1f4eb3a7aca2f355124c77"
                 },
                 "m_SlotId": 0
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "e911168cd19941769d460b858b8bbc94"
+                    "m_Id": "8c54209a8ae148e7b415c476b88d7fa9"
                 },
-                "m_SlotId": 1
+                "m_SlotId": -1695516593
             }
         },
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "e911168cd19941769d460b858b8bbc94"
+                    "m_Id": "1cb685e437f44a5b88867d51a7bf689d"
                 },
-                "m_SlotId": 2
+                "m_SlotId": 0
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "6a257ce3473b4f588ce5b785e57a23bf"
+                    "m_Id": "c2c3fcbaf6e641cb95d7c657ae88d6d5"
                 },
-                "m_SlotId": 0
+                "m_SlotId": 2142752
             }
         },
         {
@@ -523,41 +355,27 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "1831ce866c1f4eb3a7aca2f355124c77"
+                    "m_Id": "374df68081b14c7ea2c250dcd6a9896a"
                 },
                 "m_SlotId": 0
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "8c54209a8ae148e7b415c476b88d7fa9"
+                    "m_Id": "d32efae4ac6a44b384689f821581d7f6"
                 },
-                "m_SlotId": -1695516593
+                "m_SlotId": 1000078408
             }
         },
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "f7681fa1f09844cfaa7515af50294d21"
+                    "m_Id": "3aeebc200c124d7b8c208405c80f101e"
                 },
                 "m_SlotId": 0
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "8c54209a8ae148e7b415c476b88d7fa9"
-                },
-                "m_SlotId": -184697178
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "8c54209a8ae148e7b415c476b88d7fa9"
-                },
-                "m_SlotId": 1
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "de7ba93b955e4e9aa597804df9ab1333"
+                    "m_Id": "e911168cd19941769d460b858b8bbc94"
                 },
                 "m_SlotId": 1
             }
@@ -565,29 +383,15 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "925b376e82ba40188affcc7d00598ddb"
+                    "m_Id": "4833a1e248d94bfe9c24cba450ea8e9c"
                 },
-                "m_SlotId": 0
+                "m_SlotId": 1
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "de7ba93b955e4e9aa597804df9ab1333"
+                    "m_Id": "a0bde6e0b46949a3947ba0aa50efc40e"
                 },
-                "m_SlotId": 2
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "de7ba93b955e4e9aa597804df9ab1333"
-                },
-                "m_SlotId": 3
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "2d61e36637dd4401952726b94d6164a6"
-                },
-                "m_SlotId": 0
+                "m_SlotId": 1
             }
         },
         {
@@ -607,57 +411,57 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "b85178dd901342afa4d8811e533adb9a"
+                    "m_Id": "85836a7f71b945c381f755eabc4a0d33"
                 },
                 "m_SlotId": 0
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "7d834dc0c5774c56ac395adb78c342f9"
+                    "m_Id": "cdc7696a95bf4e84bc8d90c4a359d894"
                 },
-                "m_SlotId": 0
+                "m_SlotId": -2071939528
             }
         },
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "b7ad55ca53164c028478431afa094ada"
+                    "m_Id": "868c037ac7334343aead1ad344eb7884"
                 },
-                "m_SlotId": 0
+                "m_SlotId": 2
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "8f26198d28a34c26976cd48cf05e5daf"
+                    "m_Id": "3aeebc200c124d7b8c208405c80f101e"
                 },
-                "m_SlotId": -2068885393
+                "m_SlotId": 3
             }
         },
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "ac1881bfe4b54f58a45c1bd14a66b130"
+                    "m_Id": "8c54209a8ae148e7b415c476b88d7fa9"
                 },
-                "m_SlotId": 0
+                "m_SlotId": 1
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "8f26198d28a34c26976cd48cf05e5daf"
+                    "m_Id": "de7ba93b955e4e9aa597804df9ab1333"
                 },
-                "m_SlotId": -1572256160
+                "m_SlotId": 1
             }
         },
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "9d58ec965443433f855c1efa8d363765"
+                    "m_Id": "8f26198d28a34c26976cd48cf05e5daf"
                 },
-                "m_SlotId": 0
+                "m_SlotId": 1
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "8f26198d28a34c26976cd48cf05e5daf"
+                    "m_Id": "4833a1e248d94bfe9c24cba450ea8e9c"
                 },
-                "m_SlotId": 906905366
+                "m_SlotId": 0
             }
         },
         {
@@ -677,6 +481,104 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
+                    "m_Id": "925b376e82ba40188affcc7d00598ddb"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "de7ba93b955e4e9aa597804df9ab1333"
+                },
+                "m_SlotId": 2
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "9d58ec965443433f855c1efa8d363765"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "8f26198d28a34c26976cd48cf05e5daf"
+                },
+                "m_SlotId": 906905366
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "a06d02f8f04e4084bc99d89e365922de"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "cdc7696a95bf4e84bc8d90c4a359d894"
+                },
+                "m_SlotId": -1625290888
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "a0bde6e0b46949a3947ba0aa50efc40e"
+                },
+                "m_SlotId": 2
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "868c037ac7334343aead1ad344eb7884"
+                },
+                "m_SlotId": 1
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "ac1881bfe4b54f58a45c1bd14a66b130"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "8f26198d28a34c26976cd48cf05e5daf"
+                },
+                "m_SlotId": -1572256160
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "b7ad55ca53164c028478431afa094ada"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "8f26198d28a34c26976cd48cf05e5daf"
+                },
+                "m_SlotId": -2068885393
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "b85178dd901342afa4d8811e533adb9a"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "7d834dc0c5774c56ac395adb78c342f9"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
                     "m_Id": "c129261fc3c54900aa816e9dcaa3cf4f"
                 },
                 "m_SlotId": 0
@@ -691,15 +593,29 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "dfa3248a40d3447889e3fa0a03180696"
+                    "m_Id": "c2c3fcbaf6e641cb95d7c657ae88d6d5"
                 },
-                "m_SlotId": 0
+                "m_SlotId": 1
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "d07c5a8829834deeb0204f64a296fc88"
+                    "m_Id": "dbcb53d0bc8b4beaafd18761e2328f62"
                 },
-                "m_SlotId": 1393564933
+                "m_SlotId": 1
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "cdc7696a95bf4e84bc8d90c4a359d894"
+                },
+                "m_SlotId": 1
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "868c037ac7334343aead1ad344eb7884"
+                },
+                "m_SlotId": 0
             }
         },
         {
@@ -719,6 +635,34 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
+                    "m_Id": "d32efae4ac6a44b384689f821581d7f6"
+                },
+                "m_SlotId": 1
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "dbcb53d0bc8b4beaafd18761e2328f62"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "db25dd96838a410b8f124e9e32eb5bfc"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "d32efae4ac6a44b384689f821581d7f6"
+                },
+                "m_SlotId": -1219592284
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
                     "m_Id": "dbcb53d0bc8b4beaafd18761e2328f62"
                 },
                 "m_SlotId": 2
@@ -733,13 +677,13 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "8f26198d28a34c26976cd48cf05e5daf"
+                    "m_Id": "de7ba93b955e4e9aa597804df9ab1333"
                 },
-                "m_SlotId": 1
+                "m_SlotId": 3
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "4833a1e248d94bfe9c24cba450ea8e9c"
+                    "m_Id": "2d61e36637dd4401952726b94d6164a6"
                 },
                 "m_SlotId": 0
             }
@@ -747,29 +691,85 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "4833a1e248d94bfe9c24cba450ea8e9c"
+                    "m_Id": "dfa3248a40d3447889e3fa0a03180696"
                 },
-                "m_SlotId": 1
+                "m_SlotId": 0
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "a0bde6e0b46949a3947ba0aa50efc40e"
+                    "m_Id": "d07c5a8829834deeb0204f64a296fc88"
                 },
-                "m_SlotId": 1
+                "m_SlotId": 1393564933
             }
         },
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "a0bde6e0b46949a3947ba0aa50efc40e"
+                    "m_Id": "e911168cd19941769d460b858b8bbc94"
                 },
                 "m_SlotId": 2
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "868c037ac7334343aead1ad344eb7884"
+                    "m_Id": "6a257ce3473b4f588ce5b785e57a23bf"
                 },
-                "m_SlotId": 1
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "eb46609fa5f44a16ba2df1a537d27103"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "cdc7696a95bf4e84bc8d90c4a359d894"
+                },
+                "m_SlotId": 362460177
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "f01ee39ed6df4d2cb3ff52fe7d21f080"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "d32efae4ac6a44b384689f821581d7f6"
+                },
+                "m_SlotId": -58060032
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "f2e674ab88c4460ab1f8002b3474c4f6"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "cdc7696a95bf4e84bc8d90c4a359d894"
+                },
+                "m_SlotId": 1480439901
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "f7681fa1f09844cfaa7515af50294d21"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "8c54209a8ae148e7b415c476b88d7fa9"
+                },
+                "m_SlotId": -184697178
             }
         }
     ],
@@ -1184,7 +1184,7 @@
     "m_Hidden": false,
     "m_PerRendererData": false,
     "m_customAttributes": [],
-    "m_Value": 0.029999999329447746,
+    "m_Value": 0.029999999329447748,
     "m_FloatType": 0,
     "m_LiteralFloatMode": false,
     "m_RangeValues": {
@@ -1360,7 +1360,7 @@
             "x": 460.0,
             "y": -1010.0,
             "width": 208.0,
-            "height": 313.99993896484375
+            "height": 313.99993896484377
         }
     },
     "m_Slots": [
@@ -1511,7 +1511,7 @@
             "x": -1700.0,
             "y": -1240.0,
             "width": 159.0,
-            "height": 34.000152587890625
+            "height": 34.000152587890628
         }
     },
     "m_Slots": [
@@ -1598,7 +1598,7 @@
     "m_Hidden": false,
     "m_ShaderOutputName": "_TopLockStart",
     "m_StageCapability": 3,
-    "m_Value": 0.8,
+    "m_Value": 0.800000011920929,
     "m_DefaultValue": 0.0,
     "m_Labels": [],
     "m_LiteralMode": false
@@ -1654,8 +1654,8 @@
             "serializedVersion": "2",
             "x": -1700.0,
             "y": -120.0,
-            "width": 208.00006103515625,
-            "height": 312.00006103515625
+            "width": 208.00006103515626,
+            "height": 312.00006103515627
         }
     },
     "m_Slots": [
@@ -1764,8 +1764,8 @@
     "m_ObjectId": "30afeb63957a43efa8c32e22a50cbeaf",
     "m_Title": "Final Vertex Displacement · Object Space Z",
     "m_Position": {
-        "x": -760.0,
-        "y": -1330.0
+        "x": 255.0,
+        "y": -1359.0
     }
 }
 
@@ -1807,8 +1807,8 @@
     "m_ObjectId": "32d94e066c2b4ad895f882f9f7c3c95f",
     "m_Title": "Horizontal Mask · 좌우 지지대 쪽 고정",
     "m_Position": {
-        "x": -1720.0,
-        "y": -1570.0
+        "x": -1725.0,
+        "y": -1561.0
     }
 }
 
@@ -1837,7 +1837,7 @@
             "x": -1700.0,
             "y": -1930.0,
             "width": 208.0,
-            "height": 312.00006103515625
+            "height": 312.00006103515627
         }
     },
     "m_Slots": [
@@ -1915,7 +1915,7 @@
             "serializedVersion": "2",
             "x": 460.0,
             "y": -1170.0,
-            "width": 127.99990844726562,
+            "width": 127.99990844726563,
             "height": 125.0
         }
     },
@@ -2121,7 +2121,7 @@
     "m_Hidden": false,
     "m_ShaderOutputName": "_ThreadWidth",
     "m_StageCapability": 3,
-    "m_Value": 0.15,
+    "m_Value": 0.15000000596046449,
     "m_DefaultValue": 0.0,
     "m_Labels": [],
     "m_LiteralMode": false
@@ -2169,8 +2169,8 @@
     "m_ObjectId": "48f689a512214dc0b3dbaaaaa609b3cd",
     "m_Title": "Grid / Tape Alpha Selection",
     "m_Position": {
-        "x": -1120.0,
-        "y": -350.0
+        "x": -1125.0,
+        "y": -119.0
     }
 }
 
@@ -2203,8 +2203,8 @@
     "m_ObjectId": "4ddbb74f6dbb480ca7980715c8ebfcd3",
     "m_Title": "Wave Propagation · 거리별 도달 지연",
     "m_Position": {
-        "x": -1020.0,
-        "y": -1030.0
+        "x": -1025.0,
+        "y": -1021.0
     }
 }
 
@@ -2314,8 +2314,8 @@
     "m_ObjectId": "59cda3764a884969b7a309451b8d38e6",
     "m_Title": "Vertical Mask · 상단 테이프 쪽 고정",
     "m_Position": {
-        "x": -1720.0,
-        "y": -2080.0
+        "x": -1725.0,
+        "y": -2111.0
     }
 }
 
@@ -2740,7 +2740,7 @@
     "m_Hidden": false,
     "m_ShaderOutputName": "_ImpactRadius",
     "m_StageCapability": 3,
-    "m_Value": 0.35,
+    "m_Value": 0.3499999940395355,
     "m_DefaultValue": 0.0,
     "m_Labels": [],
     "m_LiteralMode": false
@@ -2859,7 +2859,7 @@
             "serializedVersion": "2",
             "x": 280.0,
             "y": -1170.0,
-            "width": 207.99990844726562,
+            "width": 207.99990844726563,
             "height": 302.0
         }
     },
@@ -2910,8 +2910,8 @@
     "m_ObjectId": "8875e9de31da4c3b8eda535ea33a9555",
     "m_Title": "Damped Oscillation · 충돌 후 감쇠 진동",
     "m_Position": {
-        "x": -1720.0,
-        "y": -1080.0
+        "x": -445.0,
+        "y": -1021.0
     }
 }
 
@@ -3142,7 +3142,7 @@
             "serializedVersion": "2",
             "x": -1100.0,
             "y": 150.0,
-            "width": 156.00003051757812,
+            "width": 156.00003051757813,
             "height": 34.0
         }
     },
@@ -3286,7 +3286,7 @@
     "m_Hidden": false,
     "m_ShaderOutputName": "_Amplitude",
     "m_StageCapability": 3,
-    "m_Value": 0.03,
+    "m_Value": 0.029999999329447748,
     "m_DefaultValue": 0.0,
     "m_Labels": [],
     "m_LiteralMode": false
@@ -3342,7 +3342,7 @@
             "serializedVersion": "2",
             "x": -820.0,
             "y": -1420.0,
-            "width": 208.00003051757812,
+            "width": 208.00003051757813,
             "height": 302.0
         }
     },
@@ -3555,8 +3555,8 @@
     "m_ObjectId": "ab8ef954b1a24132a5073134af7ac1b3",
     "m_Title": "Deform Mask · 고정 마스크 × 충돌 마스크",
     "m_Position": {
-        "x": -1100.0,
-        "y": -1770.0
+        "x": -1025.0,
+        "y": -1801.0
     }
 }
 
@@ -3725,7 +3725,7 @@
     "m_Hidden": false,
     "m_PerRendererData": false,
     "m_customAttributes": [],
-    "m_Value": 0.35,
+    "m_Value": 0.3499999940395355,
     "m_FloatType": 0,
     "m_LiteralFloatMode": false,
     "m_RangeValues": {
@@ -3864,7 +3864,7 @@
             "x": -1700.0,
             "y": -840.0,
             "width": 208.0,
-            "height": 313.99993896484375
+            "height": 313.99993896484377
         }
     },
     "m_Slots": [
@@ -4252,8 +4252,8 @@
     "m_ObjectId": "c7af72509111479b94081852204e974a",
     "m_Title": "Impact Mask · 충돌 지점 거리 마스크",
     "m_Position": {
-        "x": -1720.0,
-        "y": -1030.0
+        "x": -1725.0,
+        "y": -1021.0
     }
 }
 
@@ -4555,8 +4555,8 @@
     "m_ObjectId": "d0c0f261722d4be7b7fda9f6f8b18de5",
     "m_Title": "Surface Properties",
     "m_Position": {
-        "x": -420.0,
-        "y": -420.0
+        "x": 575.0,
+        "y": -159.0
     }
 }
 
@@ -4744,7 +4744,7 @@
             "serializedVersion": "2",
             "x": -1700.0,
             "y": -1745.0,
-            "width": 140.00006103515625,
+            "width": 140.00006103515626,
             "height": 34.0001220703125
         }
     },
@@ -4780,7 +4780,7 @@
             "serializedVersion": "2",
             "x": -1000.0,
             "y": -1620.0,
-            "width": 208.00003051757812,
+            "width": 208.00003051757813,
             "height": 302.0
         }
     },
@@ -4959,7 +4959,7 @@
             "serializedVersion": "2",
             "x": -880.0,
             "y": 70.0,
-            "width": 208.00003051757812,
+            "width": 208.00003051757813,
             "height": 326.0000305175781
         }
     },
@@ -5189,7 +5189,7 @@
     "m_Hidden": false,
     "m_PerRendererData": false,
     "m_customAttributes": [],
-    "m_Value": 0.15000000596046448,
+    "m_Value": 0.15000000596046449,
     "m_FloatType": 1,
     "m_LiteralFloatMode": false,
     "m_RangeValues": {
@@ -5294,7 +5294,7 @@
     "m_Hidden": false,
     "m_PerRendererData": false,
     "m_customAttributes": [],
-    "m_Value": 0.15000000596046448,
+    "m_Value": 0.15000000596046449,
     "m_FloatType": 0,
     "m_LiteralFloatMode": false,
     "m_RangeValues": {
@@ -5603,8 +5603,8 @@
     "m_ObjectId": "f97a14db34324ffdb8a487aa41e9533b",
     "m_Title": "Procedural Grid · 그물 패턴",
     "m_Position": {
-        "x": -1720.0,
-        "y": -530.0
+        "x": -1725.0,
+        "y": -301.0
     }
 }
 

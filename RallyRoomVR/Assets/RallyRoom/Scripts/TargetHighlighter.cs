@@ -19,6 +19,11 @@ public class TargetHighlighter : MonoBehaviour
         BindInteractableEvents();
     }
 
+    private void Start()
+    {
+        _renderer.gameObject.SetActive(false);
+    }
+    
     private void OnDisable()
     {
         UnBindInteractableEvents();

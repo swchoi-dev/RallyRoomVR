@@ -20115,13 +20115,13 @@ TrailRenderer:
   m_PreviewTimeScale: 1
   m_Parameters:
     serializedVersion: 3
-    widthMultiplier: 1
+    widthMultiplier: 0.015
     widthCurve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 0.6083908
+        value: 0.14945543
         inSlope: 0
         outSlope: 0
         tangentMode: 0
@@ -20143,8 +20143,8 @@ TrailRenderer:
     colorGradient:
       serializedVersion: 2
       key0: {r: 0.9960785, g: 0.9176471, b: 0.023529414, a: 1}
-      key1: {r: 1, g: 1, b: 1, a: 1}
-      key2: {r: 0, g: 0, b: 0, a: 0}
+      key1: {r: 1, g: 1, b: 1, a: 0.58431375}
+      key2: {r: 0, g: 0, b: 0, a: 1}
       key3: {r: 0, g: 0, b: 0, a: 0}
       key4: {r: 0, g: 0, b: 0, a: 0}
       key5: {r: 0, g: 0, b: 0, a: 0}
@@ -20159,8 +20159,8 @@ TrailRenderer:
       ctime6: 0
       ctime7: 0
       atime0: 0
-      atime1: 65535
-      atime2: 0
+      atime1: 27563
+      atime2: 23130
       atime3: 0
       atime4: 0
       atime5: 0

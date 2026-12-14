@@ -1957,6 +1957,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   _rallyController: {fileID: 212696146}
+  _ball: {fileID: 1522893380}
 --- !u!1 &218098876
 GameObject:
   m_ObjectHideFlags: 0
@@ -19331,6 +19332,7 @@ GameObject:
   - component: {fileID: 1327030007}
   - component: {fileID: 1327030006}
   - component: {fileID: 1327030005}
+  - component: {fileID: 1327030010}
   m_Layer: 5
   m_Name: ScreenCanvas
   m_TagString: Untagged
@@ -19440,6 +19442,30 @@ RectTransform:
   m_AnchoredPosition: {x: -0.042, y: 0.043}
   m_SizeDelta: {x: 1800, y: 1100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1327030010
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1327030004}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 186d7779f8981ef4aa026666a31b31ce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RallyUIController
+  _gameManager: {fileID: 212696148}
+  _rallyController: {fileID: 212696146}
+  _stateText: {fileID: 454975181}
+  _elapsedTimeText: {fileID: 21749800}
+  _rallyCountText: {fileID: 579853480}
+  _bestRallyText: {fileID: 2020958907}
+  _ballSpeedText: {fileID: 1263926465}
+  _maxSpeedText: {fileID: 2071497694}
+  _startRestartButton: {fileID: 668158846}
+  _startRestartLabel: {fileID: 709089618}
+  _mainMenuButton: {fileID: 1922104581}
+  _refreshInterval: 0.1
 --- !u!1 &1403067311
 GameObject:
   m_ObjectHideFlags: 0

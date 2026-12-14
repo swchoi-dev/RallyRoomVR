@@ -2252,6 +2252,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 9209419665b733d4ba5f547d8139c364, type: 2}
+    - target: {fileID: -5754084199372789682, guid: 047a7a924fd3aab45a5e6ab1d7dc5f8d, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: -2432090755550338912, guid: 2db9661d7e1cc8a47bc6f8fdadbf2e78, type: 3}
     - target: {fileID: 919132149155446097, guid: 047a7a924fd3aab45a5e6ab1d7dc5f8d, type: 3}
       propertyPath: m_Name
       value: Speaker_R
@@ -8087,6 +8091,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: dda8ad19fb7df1f4c9a6a726a4c66359, type: 2}
+    - target: {fileID: -5754084199372789682, guid: 80a69c3aadbc4674290af5ea34a62d91, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: -2432090755550338912, guid: 10ad2ca250836a44ab39f88c01e48573, type: 3}
     - target: {fileID: 919132149155446097, guid: 80a69c3aadbc4674290af5ea34a62d91, type: 3}
       propertyPath: m_Name
       value: TVCabinet
@@ -8610,7 +8618,7 @@ PrefabInstance:
     - target: {fileID: -5754084199372789682, guid: f9219d899c9f2f24f932efdd56210e00, type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 4300000, guid: 4b62b99825b4a5b489e34e899338de92, type: 2}
+      objectReference: {fileID: -2432090755550338912, guid: 90de26a18e615f64fac380dad385a807, type: 3}
     - target: {fileID: 919132149155446097, guid: f9219d899c9f2f24f932efdd56210e00, type: 3}
       propertyPath: m_Name
       value: RacketModel
@@ -18065,6 +18073,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 9209419665b733d4ba5f547d8139c364, type: 2}
+    - target: {fileID: -5754084199372789682, guid: 047a7a924fd3aab45a5e6ab1d7dc5f8d, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: -2432090755550338912, guid: 2db9661d7e1cc8a47bc6f8fdadbf2e78, type: 3}
     - target: {fileID: 919132149155446097, guid: 047a7a924fd3aab45a5e6ab1d7dc5f8d, type: 3}
       propertyPath: m_Name
       value: Speaker_L
@@ -18394,7 +18406,7 @@ PrefabInstance:
     - target: {fileID: -5754084199372789682, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 4300000, guid: 85fbdf0dd27b04745916ea51f970f47c, type: 2}
+      objectReference: {fileID: -2432090755550338912, guid: 1c08bf9068066234aa8ef69f6d073729, type: 3}
     - target: {fileID: 919132149155446097, guid: 88a3112e906dd7244a6bd5d5eea404ef, type: 3}
       propertyPath: m_Name
       value: TableModel
@@ -18542,6 +18554,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 43d617ba56b67f94e949648a948057ab, type: 2}
+    - target: {fileID: -5754084199372789682, guid: 43df4346be032ed48be5cf14cb7ad4f9, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: -2432090755550338912, guid: 7b101b287a4af354fadc2b46dcc9c173, type: 3}
     - target: {fileID: 919132149155446097, guid: 43df4346be032ed48be5cf14cb7ad4f9, type: 3}
       propertyPath: m_Name
       value: Sofa
@@ -25717,6 +25733,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 8fe1bd656afa92549a54835a7469d29b, type: 2}
+    - target: {fileID: -5754084199372789682, guid: e185440f79371ed408d5d36b766a7f5e, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: -2432090755550338912, guid: c125f41cf2229864a9646df87c8323a2, type: 3}
     - target: {fileID: 919132149155446097, guid: e185440f79371ed408d5d36b766a7f5e, type: 3}
       propertyPath: m_Name
       value: TVModel

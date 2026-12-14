@@ -16,6 +16,13 @@ public class RallyController : MonoBehaviour
     [SerializeField] private BallController _ball;
     [SerializeField] private Collider _floorCollider;
 
+    [Header("Rally Judgement")]
+    [SerializeField] private Collider _tableCollider;
+    [SerializeField] private Rigidbody _racketBody;
+    [Tooltip("상대방 코트 영역. 상판 충돌 지점의 XZ가 이 Collider 범위 안이면 상대 코트 바운스로 판정한다")]
+    [SerializeField] private Collider _awayArea;
+
+    [Header("Reset")]
     [Tooltip("바닥 충돌 후 공을 초기 위치로 되돌리기까지의 대기 시간")]
     [SerializeField] private float _resetDelaySeconds = 1f;
 
@@ -28,9 +35,38 @@ public class RallyController : MonoBehaviour
     private float _stateElapsed;
     private float _idleElapsed;
 
+    // 마지막 라켓 타격 이후 아직 상대 코트 바운스가 집계되지 않았는지 여부.
+    // 타격 1회당 유효 바운스는 최대 1회만 집계한다.
+    private bool _hasUncountedHit;
+
     public event Action<RallyState> StateChanged;
+    public event Action<int> RallyCountChanged;
+    public event Action<int> RallyEnded;
 
     public RallyState State { get; private set; } = RallyState.Ready;
+    public bool IsCountingRally { get; private set; }
+    public int RallyCount { get; private set; }
+
+    public void BeginRallySession()
+    {
+        IsCountingRally = true;
+        ResetBall();
+    }
+
+    public void EndRallySession()
+    {
+        IsCountingRally = false;
+        ResetBall();
+    }
+
+    public void ResetBall()
+    {
+        SetState(RallyState.Resetting);
+        _hasUncountedHit = false;
+        SetRallyCount(0);
+        _ball.ResetToSpawn();
+        SetState(RallyState.Ready);
+    }
 
     private void OnEnable()
     {
@@ -70,13 +106,6 @@ public class RallyController : MonoBehaviour
         Gizmos.DrawWireCube(_playArea.center, _playArea.size);
     }
 
-    public void ResetBall()
-    {
-        SetState(RallyState.Resetting);
-        _ball.ResetToSpawn();
-        SetState(RallyState.Ready);
-    }
-
     private void BindBallEvents()
     {
         _ball.Released += OnBallReleased;
@@ -97,20 +126,45 @@ public class RallyController : MonoBehaviour
 
     private void OnBallCollided(Collision collision)
     {
-        if (State == RallyState.Resetting || _ball.IsHeld)
+        if (State == RallyState.Resetting || State == RallyState.BallLost || _ball.IsHeld)
             return;
 
         if (collision.collider == _floorCollider)
         {
-            if (State != RallyState.BallLost)
-                SetState(RallyState.BallLost);
+            LoseBall();
+            return;
+        }
+
+        if (collision.rigidbody != null && collision.rigidbody == _racketBody)
+        {
+            _hasUncountedHit = true;
+
+            // 손으로 놓지 않고 라켓으로 바로 쳐낸 경우에도 플레이를 시작한다.
+            if (State == RallyState.Ready)
+                SetState(RallyState.InPlay);
 
             return;
         }
 
-        // 손으로 놓지 않고 라켓 등으로 바로 쳐낸 경우에도 플레이를 시작한다.
-        if (State == RallyState.Ready && collision.rigidbody != null)
-            SetState(RallyState.InPlay);
+        if (collision.collider == _tableCollider)
+            OnTableBounce(collision.GetContact(0).point);
+    }
+
+    private void OnTableBounce(Vector3 contactPoint)
+    {
+        if (!IsCountingRally || !_hasUncountedHit || !IsInsideAwayArea(contactPoint))
+            return;
+
+        _hasUncountedHit = false;
+        SetRallyCount(RallyCount + 1);
+    }
+
+    private bool IsInsideAwayArea(Vector3 point)
+    {
+        // 상판 충돌 지점은 Trigger 두께 밖일 수 있으므로 높이를 제외하고 XZ 범위만 비교한다.
+        var bounds = _awayArea.bounds;
+        return point.x >= bounds.min.x && point.x <= bounds.max.x
+            && point.z >= bounds.min.z && point.z <= bounds.max.z;
     }
 
     private void CheckAbnormalBall()
@@ -123,7 +177,7 @@ public class RallyController : MonoBehaviour
 
         if (!_playArea.Contains(_ball.Position))
         {
-            SetState(RallyState.BallLost);
+            LoseBall();
             return;
         }
 
@@ -136,7 +190,24 @@ public class RallyController : MonoBehaviour
             : 0f;
 
         if (_idleElapsed >= _idleResetSeconds)
-            SetState(RallyState.BallLost);
+            LoseBall();
+    }
+
+    private void LoseBall()
+    {
+        SetState(RallyState.BallLost);
+
+        if (IsCountingRally)
+            RallyEnded?.Invoke(RallyCount);
+    }
+
+    private void SetRallyCount(int count)
+    {
+        if (RallyCount == count)
+            return;
+
+        RallyCount = count;
+        RallyCountChanged?.Invoke(count);
     }
 
     private void SetState(RallyState state)

@@ -1868,6 +1868,7 @@ GameObject:
   m_Component:
   - component: {fileID: 212696147}
   - component: {fileID: 212696146}
+  - component: {fileID: 212696148}
   m_Layer: 0
   m_Name: GameSystems
   m_TagString: Untagged
@@ -1889,6 +1890,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RallyController
   _ball: {fileID: 1522893380}
   _floorCollider: {fileID: 816835218}
+  _tableCollider: {fileID: 54015203}
+  _racketBody: {fileID: 5467933}
+  _awayArea: {fileID: 514023734}
   _resetDelaySeconds: 1
   _idleResetSeconds: 3
   _playArea:
@@ -1909,6 +1913,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &212696148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 212696145}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2a35e6e05f9edc4babcd69d4e95159f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  _rallyController: {fileID: 212696146}
 --- !u!1 &218098876
 GameObject:
   m_ObjectHideFlags: 0

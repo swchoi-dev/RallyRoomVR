@@ -3,19 +3,15 @@ using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
 
-[RequireComponent(typeof(XRSimpleInteractable), typeof(Renderer))]
+[RequireComponent(typeof(XRSimpleInteractable))]
 public class TargetHighlighter : MonoBehaviour
 {
-    [SerializeField] private Color _highlightColor = Color.red;
-
-    private Color _originalColor;
     private XRSimpleInteractable _interactable;
     private Renderer _renderer;
     
     private void Awake()
     {
         CacheComponents();
-        Initialzie();
     }
 
     private void OnEnable()
@@ -31,12 +27,7 @@ public class TargetHighlighter : MonoBehaviour
     private void CacheComponents()
     {
         _interactable = GetComponent<XRSimpleInteractable>();
-        _renderer = GetComponent<Renderer>();
-    }
-
-    private void Initialzie()
-    {
-        _originalColor = _renderer.material.color;
+        _renderer = GetComponentInChildren<Renderer>();
     }
 
     private void BindInteractableEvents()
@@ -53,11 +44,11 @@ public class TargetHighlighter : MonoBehaviour
 
     private void OnFirstHoverEntered(HoverEnterEventArgs args)
     {
-        _renderer.material.color = _highlightColor;
+        _renderer.gameObject.SetActive(true);
     }
 
     private void OnLastHoverExited(HoverExitEventArgs args)
     {
-        _renderer.material.color = _originalColor;
+        _renderer.gameObject.SetActive(false);
     }
 }

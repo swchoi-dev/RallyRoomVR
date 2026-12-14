@@ -41,6 +41,13 @@ public class BallController : MonoBehaviour
         StartCoroutine(PlaceAtSpawnAtEndOfFrame());
     }
 
+    public void Launch(Vector3 velocity)
+    {
+        // 회전이 남아 있으면 바운스 방향이 달라지므로 회전을 제거해 계산한 궤적을 따르게 한다.
+        _rigidbody.linearVelocity = velocity;
+        _rigidbody.angularVelocity = Vector3.zero;
+    }
+
     private void Awake()
     {
         CacheComponents();

@@ -5,6 +5,7 @@ public enum RallyState
 {
     Ready,
     InPlay,
+    Returning,
     BallLost,
     Resetting
 }
@@ -39,6 +40,9 @@ public class RallyController : MonoBehaviour
     // 타격 1회당 유효 바운스는 최대 1회만 집계한다.
     private bool _hasUncountedHit;
 
+    // 유효한 상대 코트 바운스 이후 자동 리시브를 기다리는지 여부. 리시브 1회 후 해제한다.
+    private bool _isAwaitingReceive;
+
     public event Action<RallyState> StateChanged;
     public event Action<int> RallyCountChanged;
     public event Action<int> RallyEnded;
@@ -59,10 +63,26 @@ public class RallyController : MonoBehaviour
         ResetBall();
     }
 
+    public bool TryBeginReceive()
+    {
+        if (!IsCountingRally || State != RallyState.InPlay || !_isAwaitingReceive || _ball.IsHeld)
+            return false;
+
+        // 상대방 방향으로 진행 중인 공만 받아친다.
+        var awayDirection = _awayArea.bounds.center - _tableCollider.bounds.center;
+        if (Vector3.Dot(_ball.Velocity, awayDirection) <= 0f)
+            return false;
+
+        _isAwaitingReceive = false;
+        SetState(RallyState.Returning);
+        return true;
+    }
+
     public void ResetBall()
     {
         SetState(RallyState.Resetting);
         _hasUncountedHit = false;
+        _isAwaitingReceive = false;
         SetRallyCount(0);
         _ball.ResetToSpawn();
         SetState(RallyState.Ready);
@@ -91,6 +111,7 @@ public class RallyController : MonoBehaviour
         {
             case RallyState.Ready:
             case RallyState.InPlay:
+            case RallyState.Returning:
                 CheckAbnormalBall();
                 break;
             case RallyState.BallLost:
@@ -138,9 +159,10 @@ public class RallyController : MonoBehaviour
         if (collision.rigidbody != null && collision.rigidbody == _racketBody)
         {
             _hasUncountedHit = true;
+            _isAwaitingReceive = false;
 
-            // 손으로 놓지 않고 라켓으로 바로 쳐낸 경우에도 플레이를 시작한다.
-            if (State == RallyState.Ready)
+            // 손으로 놓지 않고 라켓으로 바로 쳐낸 경우, 리시브된 공을 다시 친 경우 플레이를 이어간다.
+            if (State != RallyState.InPlay)
                 SetState(RallyState.InPlay);
 
             return;
@@ -156,6 +178,7 @@ public class RallyController : MonoBehaviour
             return;
 
         _hasUncountedHit = false;
+        _isAwaitingReceive = true;
         SetRallyCount(RallyCount + 1);
     }
 
@@ -182,7 +205,7 @@ public class RallyController : MonoBehaviour
         }
 
         // Ready 상태에서는 초기 위치에 정지해 있는 것이 정상이므로 정지 판정을 하지 않는다.
-        if (State != RallyState.InPlay)
+        if (State == RallyState.Ready)
             return;
 
         _idleElapsed = _ball.Velocity.sqrMagnitude < IdleSpeedThreshold * IdleSpeedThreshold

@@ -96,11 +96,11 @@ public class HapticManager : MonoBehaviour
         float amplitude,
         float duration)
     {
-        if (interactor == _leftInteractor)
+        if (ReferenceEquals(interactor, _leftInteractor))
         {
             _leftHaptic.SendHapticImpulse(amplitude, duration);
         }
-        else if (interactor == _rightInteractor)
+        else if (ReferenceEquals(interactor, _rightInteractor))
         {
             _rightHaptic.SendHapticImpulse(amplitude, duration);
         }

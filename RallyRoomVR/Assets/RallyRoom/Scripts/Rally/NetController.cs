@@ -1,7 +1,6 @@
 using UnityEngine;
 
 [RequireComponent(typeof(MeshRenderer))]
-[RequireComponent(typeof(MeshFilter))]
 public class NetController : MonoBehaviour
 {
     private static readonly int ImpactElapsedId =
@@ -19,13 +18,17 @@ public class NetController : MonoBehaviour
     private static readonly int PropagationSpeedId =
         Shader.PropertyToID("_PropagationSpeed");
 
+    [Header("Ball Impact")]
+    [SerializeField] private BallController _ball;
+    [SerializeField] private float _minImpactSpeed = 0.5f;
+    [SerializeField] private float _maxImpactSpeed = 10f;
+    
     // 충돌 지점에서의 감쇠 진동 시간 (exp(-Damping * t) 가 충분히 작아지는 시간)
     private const float BaseOscillationDuration = 1.5f;
 
     private const float MinPropagationSpeed = 0.0001f;
 
     private MeshRenderer _renderer;
-    private MeshFilter _meshFilter;
     private MaterialPropertyBlock _propertyBlock;
 
     private Vector3 _impactPositionOS;
@@ -37,10 +40,29 @@ public class NetController : MonoBehaviour
     private void Awake()
     {
         _renderer = GetComponent<MeshRenderer>();
-        _meshFilter = GetComponent<MeshFilter>();
         _propertyBlock = new MaterialPropertyBlock();
 
         ApplyProperties();
+    }
+    
+    private void OnEnable()
+    {
+        BindBallEvents();
+    }
+
+    private void OnDisable()
+    {
+        UnBindBallEvents();
+    }
+
+    private void BindBallEvents()
+    {
+        _ball.Impacted += OnBallImpacted;
+    }
+
+    private void UnBindBallEvents()
+    {
+        _ball.Impacted -= OnBallImpacted;
     }
 
     private void Update()
@@ -120,53 +142,23 @@ public class NetController : MonoBehaviour
 
         _renderer.SetPropertyBlock(_propertyBlock);
     }
-
-    private void TestImpact(float normalizedWidth)
+    
+    private void OnBallImpacted(BallImpactData data)
     {
-        if (!Application.isPlaying)
+        if (data.Type != BallContactType.Net)
             return;
 
-        Bounds bounds = _meshFilter.sharedMesh.bounds;
+        if (_ball.IsHeld)
+            return;
 
-        // 메시의 가장 긴 로컬 축을 네트의 폭 방향으로 사용한다.
-        int widthAxis = GetLongestAxis(bounds.size);
+        if (data.ImpactSpeed < _minImpactSpeed)
+            return;
 
-        Vector3 localPosition = bounds.center;
+        float strength = Mathf.InverseLerp(
+            _minImpactSpeed,
+            _maxImpactSpeed,
+            data.ImpactSpeed);
 
-        localPosition[widthAxis] = Mathf.Lerp(
-            bounds.min[widthAxis],
-            bounds.max[widthAxis],
-            normalizedWidth);
-
-        Vector3 worldPosition =
-            transform.TransformPoint(localPosition);
-
-        Impact(worldPosition, 1f);
-    }
-
-    private static int GetLongestAxis(Vector3 size)
-    {
-        if (size.x >= size.y && size.x >= size.z)
-            return 0;
-
-        return size.y >= size.z ? 1 : 2;
-    }
-
-    [ContextMenu("Test Impact - Left")]
-    private void TestImpactLeft()
-    {
-        TestImpact(0.25f);
-    }
-
-    [ContextMenu("Test Impact - Center")]
-    private void TestImpactCenter()
-    {
-        TestImpact(0.5f);
-    }
-
-    [ContextMenu("Test Impact - Right")]
-    private void TestImpactRight()
-    {
-        TestImpact(0.75f);
+        Impact(data.Point, strength);
     }
 }

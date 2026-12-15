@@ -1,4 +1,6 @@
+using System;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 [RequireComponent(typeof(BoxCollider))]
 public class ReceiveController : MonoBehaviour
@@ -17,6 +19,8 @@ public class ReceiveController : MonoBehaviour
 
     private Rigidbody _ballBody;
 
+    public event Action BallReturned;
+    
     private void Awake()
     {
         _ballBody = _ball.GetComponent<Rigidbody>();
@@ -27,9 +31,7 @@ public class ReceiveController : MonoBehaviour
         if (other.attachedRigidbody != _ballBody || !_rallyController.TryBeginReceive())
             return;
 
-        var randomOffset = Random.insideUnitCircle * _targetRadius;
-        var target = _receiveTarget.position + new Vector3(randomOffset.x, 0f, randomOffset.y);
-        _ball.Launch(CalculateReturnVelocity(_ball.Position, target));
+        ReturnToBall();
     }
 
     private Vector3 CalculateReturnVelocity(Vector3 start, Vector3 target)
@@ -79,5 +81,16 @@ public class ReceiveController : MonoBehaviour
             Gizmos.DrawLine(previous, next);
             previous = next;
         }
+    }
+
+    private void ReturnToBall()
+    {
+        var randomOffset = Random.insideUnitCircle * _targetRadius;
+        
+        var target = _receiveTarget.position + new Vector3(randomOffset.x, 0f, randomOffset.y);
+        
+        _ball.Launch(CalculateReturnVelocity(_ball.Position, target));
+        
+        BallReturned?.Invoke();
     }
 }

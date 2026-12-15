@@ -22,12 +22,7 @@ public class BallController : MonoBehaviour
     public bool IsHeld => _grabInteractable.isSelected;
     public Vector3 Position => _rigidbody.position;
     public Vector3 Velocity => _rigidbody.linearVelocity;
-
-    public void ResetBallTrail()
-    {
-        _trailRenderer.Clear();
-    }
-
+    
     public void ResetToSpawn()
     {
         if (!IsHeld)
@@ -67,9 +62,22 @@ public class BallController : MonoBehaviour
     private void OnCollisionEnter(Collision collision)
     {
         BallContactType type = GetContactType(collision.collider);
+        
+        if (type == BallContactType.None)
+            return;
+
+        if (collision.contactCount == 0)
+            return;
+        
         ContactPoint contact = collision.contacts[0];
         
-        BallImpactData data = new(type, contact.point, contact.normal, collision.relativeVelocity.magnitude, collision.collider);
+        BallImpactData data = new(
+            type,
+            contact.point,
+            contact.normal,
+            collision.relativeVelocity.magnitude,
+            collision.collider);
+        
         Impacted?.Invoke(data);
     }
 

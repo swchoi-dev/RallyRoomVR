@@ -15,11 +15,9 @@ public class RallyController : MonoBehaviour
     private const float IdleSpeedThreshold = 0.05f;
 
     [SerializeField] private BallController _ball;
-    [SerializeField] private Collider _floorCollider;
 
     [Header("Rally Judgement")]
     [SerializeField] private Collider _tableCollider;
-    [SerializeField] private Rigidbody _racketBody;
     [Tooltip("상대방 코트 영역. 상판 충돌 지점의 XZ가 이 Collider 범위 안이면 상대 코트 바운스로 판정한다")]
     [SerializeField] private Collider _awayArea;
 
@@ -147,17 +145,25 @@ public class RallyController : MonoBehaviour
 
     private void OnBallImpacted(BallImpactData data)
     {
-        
-    }
-
-    private void OnTableBounce(Vector3 contactPoint)
-    {
-        if (!IsCountingRally || !_hasUncountedHit || !IsInsideAwayArea(contactPoint))
+        if (State == RallyState.Resetting ||
+            State == RallyState.BallLost ||
+            _ball.IsHeld)
+        {
             return;
+        }
 
-        _hasUncountedHit = false;
-        _isAwaitingReceive = true;
-        SetRallyCount(RallyCount + 1);
+        switch (data.Type)
+        {
+            case BallContactType.Floor:
+                LoseBall();
+                break;
+            case BallContactType.Blade:
+                OnRacketHit();
+                break;
+            case BallContactType.Table:
+                OnTableBounce(data.Point);
+                break;
+        }
     }
 
     private bool IsInsideAwayArea(Vector3 point)
@@ -200,6 +206,27 @@ public class RallyController : MonoBehaviour
 
         if (IsCountingRally)
             RallyEnded?.Invoke(RallyCount);
+    }
+
+    private void OnRacketHit()
+    {
+        _hasUncountedHit = true;
+        _isAwaitingReceive = false;
+
+        if (State != RallyState.InPlay)
+        {
+            SetState(RallyState.InPlay);
+        }
+    }
+    
+    private void OnTableBounce(Vector3 contactPoint)
+    {
+        if (!IsCountingRally || !_hasUncountedHit || !IsInsideAwayArea(contactPoint))
+            return;
+
+        _hasUncountedHit = false;
+        _isAwaitingReceive = true;
+        SetRallyCount(RallyCount + 1);
     }
 
     private void SetRallyCount(int count)

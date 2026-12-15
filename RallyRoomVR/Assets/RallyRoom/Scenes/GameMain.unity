@@ -20805,6 +20805,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BallController
   _spawnPoint: {fileID: 1845203983}
+  _hitSpeedMultiplier: 0.85
+  _maxHitSpeed: 5
 --- !u!1 &1555862424
 GameObject:
   m_ObjectHideFlags: 0

@@ -10,6 +10,12 @@ public class BallController : MonoBehaviour
 {
     [SerializeField] private Transform _spawnPoint;
     
+    [Header("Hit Settings")]
+    [SerializeField, Range(0.1f, 1f)]
+    private float _hitSpeedMultiplier = 0.7f;
+
+    [SerializeField, Min(0.1f)]
+    private float _maxHitSpeed = 6f;
     
     private XRGrabInteractable _grabInteractable;
     private TrailRenderer _trailRenderer;
@@ -79,6 +85,11 @@ public class BallController : MonoBehaviour
             collision.relativeVelocity.magnitude,
             collision.collider);
         
+        if (type == BallContactType.Blade && !IsHeld)
+        {
+            AdjustHitVelocity();
+        }
+        
         Impacted?.Invoke(data);
     }
 
@@ -140,4 +151,12 @@ public class BallController : MonoBehaviour
             : BallContactType.None;
     }
     
+    private void AdjustHitVelocity()
+    {
+        Vector3 velocity =
+            _rigidbody.linearVelocity * _hitSpeedMultiplier;
+
+        _rigidbody.linearVelocity =
+            Vector3.ClampMagnitude(velocity, _maxHitSpeed);
+    }
 }

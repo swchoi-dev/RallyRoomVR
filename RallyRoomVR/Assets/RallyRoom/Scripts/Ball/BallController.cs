@@ -3,6 +3,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
+using UnityEngine.XR.Interaction.Toolkit.Interactors;
 
 [RequireComponent(typeof(XRGrabInteractable), typeof(TrailRenderer), typeof(Rigidbody))]
 public class BallController : MonoBehaviour
@@ -15,7 +16,7 @@ public class BallController : MonoBehaviour
     private Rigidbody _rigidbody;
     private readonly WaitForEndOfFrame _waitForEndOfFrame = new WaitForEndOfFrame();
 
-    public event Action Grabbed;
+    public event Action<IXRSelectInteractor> Grabbed;
     public event Action Released;
     public event Action<BallImpactData> Impacted;
 
@@ -105,7 +106,8 @@ public class BallController : MonoBehaviour
         // 손에 든 동안의 궤적은 그리지 않고, 놓는 순간부터 비행 궤적을 그린다.
         _trailRenderer.emitting = false;
         _trailRenderer.Clear();
-        Grabbed?.Invoke();
+        
+        Grabbed?.Invoke(args.interactorObject);
     }
 
     private void OnSelectExit(SelectExitEventArgs args)

@@ -8,7 +8,8 @@ using UnityEngine.XR.Interaction.Toolkit.Interactables;
 public class BallController : MonoBehaviour
 {
     [SerializeField] private Transform _spawnPoint;
-
+    
+    
     private XRGrabInteractable _grabInteractable;
     private TrailRenderer _trailRenderer;
     private Rigidbody _rigidbody;
@@ -16,7 +17,7 @@ public class BallController : MonoBehaviour
 
     public event Action Grabbed;
     public event Action Released;
-    public event Action<Collision> Collided;
+    public event Action<BallImpactData> Impacted;
 
     public bool IsHeld => _grabInteractable.isSelected;
     public Vector3 Position => _rigidbody.position;
@@ -65,7 +66,11 @@ public class BallController : MonoBehaviour
 
     private void OnCollisionEnter(Collision collision)
     {
-        Collided?.Invoke(collision);
+        BallContactType type = GetContactType(collision.collider);
+        ContactPoint contact = collision.contacts[0];
+        
+        BallImpactData data = new(type, contact.point, contact.normal, collision.relativeVelocity.magnitude, collision.collider);
+        Impacted?.Invoke(data);
     }
 
     private void CacheComponents()
@@ -117,4 +122,12 @@ public class BallController : MonoBehaviour
         _rigidbody.Sleep();
         _trailRenderer.Clear();
     }
+    
+    private BallContactType GetContactType(Collider other)
+    {
+        return other.TryGetComponent<BallContactTarget>(out var target)
+            ? target.ContactType
+            : BallContactType.None;
+    }
+    
 }

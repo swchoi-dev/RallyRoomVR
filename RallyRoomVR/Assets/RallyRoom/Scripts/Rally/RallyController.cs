@@ -130,13 +130,13 @@ public class RallyController : MonoBehaviour
     private void BindBallEvents()
     {
         _ball.Released += OnBallReleased;
-        _ball.Collided += OnBallCollided;
+        _ball.Impacted += OnBallImpacted;
     }
 
     private void UnBindBallEvents()
     {
         _ball.Released -= OnBallReleased;
-        _ball.Collided -= OnBallCollided;
+        _ball.Impacted -= OnBallImpacted;
     }
 
     private void OnBallReleased()
@@ -145,31 +145,9 @@ public class RallyController : MonoBehaviour
             SetState(RallyState.InPlay);
     }
 
-    private void OnBallCollided(Collision collision)
+    private void OnBallImpacted(BallImpactData data)
     {
-        if (State == RallyState.Resetting || State == RallyState.BallLost || _ball.IsHeld)
-            return;
-
-        if (collision.collider == _floorCollider)
-        {
-            LoseBall();
-            return;
-        }
-
-        if (collision.rigidbody != null && collision.rigidbody == _racketBody)
-        {
-            _hasUncountedHit = true;
-            _isAwaitingReceive = false;
-
-            // 손으로 놓지 않고 라켓으로 바로 쳐낸 경우, 리시브된 공을 다시 친 경우 플레이를 이어간다.
-            if (State != RallyState.InPlay)
-                SetState(RallyState.InPlay);
-
-            return;
-        }
-
-        if (collision.collider == _tableCollider)
-            OnTableBounce(collision.GetContact(0).point);
+        
     }
 
     private void OnTableBounce(Vector3 contactPoint)

@@ -480,9 +480,10 @@ GameObject:
   m_Component:
   - component: {fileID: 54015202}
   - component: {fileID: 54015203}
+  - component: {fileID: 54015204}
   m_Layer: 0
   m_Name: TableTennisTable
-  m_TagString: Untagged
+  m_TagString: Table
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -526,6 +527,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.525, y: 0.025, z: 2.74}
   m_Center: {x: 0, y: 0.7475, z: 0}
+--- !u!114 &54015204
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 54015201}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2763d289351cfe41a60be59a4013e33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BallContactTarget
+  _contactType: 3
 --- !u!1001 &63758487
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7848,6 +7862,7 @@ GameObject:
   m_Component:
   - component: {fileID: 379743183}
   - component: {fileID: 379743184}
+  - component: {fileID: 379743185}
   m_Layer: 0
   m_Name: TableTennisNet
   m_TagString: Untagged
@@ -7892,6 +7907,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.83, y: 0.1525, z: 0.01}
   m_Center: {x: 0, y: 0.07625, z: 0}
+--- !u!114 &379743185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 379743182}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2763d289351cfe41a60be59a4013e33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BallContactTarget
+  _contactType: 2
 --- !u!1 &393873994
 GameObject:
   m_ObjectHideFlags: 0
@@ -11240,9 +11268,10 @@ GameObject:
   - component: {fileID: 816835220}
   - component: {fileID: 816835219}
   - component: {fileID: 816835218}
+  - component: {fileID: 816835222}
   m_Layer: 0
   m_Name: Floor
-  m_TagString: Untagged
+  m_TagString: Floor
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 64
@@ -11340,6 +11369,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2089406729}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &816835222
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 816835217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2763d289351cfe41a60be59a4013e33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BallContactTarget
+  _contactType: 4
 --- !u!1 &820056496
 GameObject:
   m_ObjectHideFlags: 0
@@ -28694,9 +28736,10 @@ GameObject:
   - component: {fileID: 1798475332}
   - component: {fileID: 1798475334}
   - component: {fileID: 1798475333}
+  - component: {fileID: 1798475335}
   m_Layer: 0
   m_Name: ReceiveArea
-  m_TagString: Untagged
+  m_TagString: ReceiveArea
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -28755,6 +28798,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.125, y: 1.4, z: 0.6}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1798475335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1798475331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2763d289351cfe41a60be59a4013e33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BallContactTarget
+  _contactType: 5
 --- !u!43 &1812233569
 Mesh:
   m_ObjectHideFlags: 0
